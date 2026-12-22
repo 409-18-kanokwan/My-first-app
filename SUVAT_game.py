@@ -1,10 +1,3 @@
-app.py
-requirements.txt
-README.md
-
-history.csv   (ระบบจะสร้างให้อัตโนมัติหากยังไม่มี)
-streamlit>=1.35.0
-pandas>=2.0.0
 from datetime import datetime
 from pathlib import Path
 import random
