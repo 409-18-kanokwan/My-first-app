@@ -1,7 +1,7 @@
 app.py
 requirements.txt
 README.md
-data/
+
 history.csv   (ระบบจะสร้างให้อัตโนมัติหากยังไม่มี)
 streamlit>=1.35.0
 pandas>=2.0.0
