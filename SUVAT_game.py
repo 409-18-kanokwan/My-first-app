@@ -1,4 +1,4 @@
-physics-motion-game/
+physicsmotiongame/
 app.py
 requirements.txt
 README.md
